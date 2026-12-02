@@ -1,0 +1,36 @@
+// 아홉 게임과 목록 화면이 같이 쓰는 화면 글. 근거와 규칙: docs/말투 표.md (원어민 검토 전)
+export const COMMON = {
+  ko: {
+    home: '게임 목록', score: '점수', best: '최고', start: '탭해서 시작', gameOver: '게임 오버',
+    again: '다시 하기', share: '공유', newBest: '신기록!', soundOn: '소리 켜기', soundOff: '소리 끄기',
+    challenge: '이 기록 깰 수 있어요?', shareText: '{game}에서 {score}점! 이 기록 깰 수 있어요?',
+    a2hs: "공유 → '홈 화면에 추가'를 누르면 앱처럼 열 수 있어요", perfect: '퍼펙트!',
+    musicOn: '음악 켜기', musicOff: '음악 끄기', stars: '별', missions: '오늘의 미션', missionDone: '미션 완료!',
+    m_plays: '{n}판 하기', m_score: '한 판에 {n}점', m_total: '오늘 합계 {n}점', m_share: '기록 공유하기',
+    m_perfect: '퍼펙트 {n}번', m_combo: '콤보 {n} 만들기', m_merge: '{n}번 합치기', m_clear: '줄 {n}개 지우기', m_chain: '한 번에 {n}개 연쇄',
+    dailyGift: '오늘의 선물', streakDay: '{n}일째', vsBanner: '{n}점 넘기기 도전!', vsWin: '이겼다!', vsLose: '아깝다!',
+    collection: '캐릭터 꾸미기', colors: '색', accs: '소품', notEnough: '별이 모자라요', meet: '한 판 하면 만나요', close: '닫기',
+  },
+  en: {
+    home: 'All games', score: 'Score', best: 'Best', start: 'Tap to start', gameOver: 'Game Over',
+    again: 'Play again', share: 'Share', newBest: 'New best!', soundOn: 'Sound on', soundOff: 'Sound off',
+    challenge: 'Can you beat me?', shareText: 'I scored {score} in {game}! Can you beat me?',
+    a2hs: 'Tap Share → "Add to Home Screen" to play it like an app', perfect: 'Perfect!',
+    musicOn: 'Music on', musicOff: 'Music off', stars: 'Stars', missions: 'Daily missions', missionDone: 'Mission done!',
+    m_plays: 'Play {n} rounds', m_score: 'Score {n} in one round', m_total: '{n} points today', m_share: 'Share a score',
+    m_perfect: 'Land {n} perfects', m_combo: 'Hit a {n} combo', m_merge: 'Merge {n} times', m_clear: 'Clear {n} lines', m_chain: 'Chain {n} in one go',
+    dailyGift: 'Daily gift', streakDay: 'Day {n}', vsBanner: 'Beat {n}!', vsWin: 'You win!', vsLose: 'So close!',
+    collection: 'Dress up', colors: 'Colors', accs: 'Extras', notEnough: 'Need more stars', meet: 'Play once to unlock', close: 'Close',
+  },
+  zh: {
+    home: '全部游戏', score: '分数', best: '最高', start: '点击开始', gameOver: '游戏结束',
+    again: '再来一局', share: '分享', newBest: '新纪录！', soundOn: '音效：开', soundOff: '音效：关',
+    challenge: '你能超过我吗？', shareText: '我在 {game} 拿了 {score} 分，你能超过我吗？',
+    a2hs: '点「共享」→「添加到主屏幕」，像 App 一样打开', perfect: '完美！',
+    musicOn: '音乐：开', musicOff: '音乐：关', stars: '星星', missions: '每日任务', missionDone: '任务完成！',
+    m_plays: '玩 {n} 局', m_score: '单局拿 {n} 分', m_total: '今天累计 {n} 分', m_share: '分享一次成绩',
+    m_perfect: '完美 {n} 次', m_combo: '达成 {n} 连击', m_merge: '合并 {n} 次', m_clear: '消除 {n} 行', m_chain: '一次连锁 {n} 个',
+    dailyGift: '每日礼物', streakDay: '第 {n} 天', vsBanner: '挑战超过 {n} 分！', vsWin: '赢了！', vsLose: '差一点！',
+    collection: '角色装扮', colors: '颜色', accs: '装饰', notEnough: '星星不够', meet: '玩一局就能解锁', close: '关闭',
+  },
+};
