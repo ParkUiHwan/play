@@ -1,0 +1,10 @@
+// 오프라인에서도 열리게: 처음 받은 파일을 저장해 두고, 인터넷이 되면 새 것으로 바꾼다.
+const C = 'blockfill-202612111005';
+const FILES = ['./', './index.html', './game.js', './art/bg.webp', './manifest.webmanifest', './icon.svg', '../shared/core.js', '../shared/strings.js', '../shared/style.css', '../shared/audio.js', '../shared/meta.js', '../shared/ads.js', '../shared/portal.js'];
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(C).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('blockfill-') && k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', (e) => {
+  const u = new URL(e.request.url);
+  if (u.origin !== location.origin || e.request.method !== 'GET') return;
+  e.respondWith(fetch(e.request).then((r) => { const cp = r.clone(); caches.open(C).then((c) => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request)));
+});

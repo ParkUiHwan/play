@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Merglet</title>
+<link rel="canonical" href="../merglet/">
+<script>
+// 옛 주소(/pebblo/)로 온 사람을 새 이름(/merglet/)으로 보낸다. 최고 점수도 옮긴다.
+try { const o = localStorage.getItem('mg.best.pebblo'); const n = localStorage.getItem('mg.best.merglet');
+  if (o !== null && (n === null || +o > +n)) localStorage.setItem('mg.best.merglet', o); } catch (e) {}
+try { navigator.serviceWorker && navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => { if (r.scope.includes('/pebblo/')) r.unregister(); })); } catch (e) {}
+location.replace('../merglet/' + location.search);
+</script></head>
+<body><a href="../merglet/">Merglet</a></body></html>

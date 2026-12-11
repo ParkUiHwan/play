@@ -1,0 +1,28 @@
+{
+  "name": "Scarwall",
+  "short_name": "Scarwall",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#241c17",
+  "theme_color": "#241c17",
+  "description": "Make enemies collide in a 5×5 tactics puzzle. Every crash leaves a scar that becomes a wall on the next floor.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
